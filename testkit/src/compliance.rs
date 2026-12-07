@@ -1,6 +1,9 @@
-use soroban_sdk::{contract, contractimpl, panic_with_error, symbol_short, Address, Env};
+use soroban_sdk::{contract, contractimpl, panic_with_error, symbol_short, Address, Env, Vec};
 use stellar_tokens::rwa::{
-    compliance::{storage as compliance, Compliance, ComplianceError, ComplianceHook},
+    compliance::{
+        storage as compliance, AccountSnapshot, Compliance, ComplianceError, ComplianceHook,
+        TransferKind,
+    },
     utils::token_binder::{self, TokenBinder},
 };
 

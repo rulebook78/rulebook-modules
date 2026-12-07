@@ -1,4 +1,6 @@
-use soroban_sdk::{contract, contractimpl, panic_with_error, symbol_short, Address, Env, Vec};
+use soroban_sdk::{
+    contract, contractimpl, panic_with_error, symbol_short, Address, Env, MuxedAddress, String, Vec,
+};
 use stellar_contract_utils::pausable::{self, Pausable};
 use stellar_tokens::{
     fungible::{
