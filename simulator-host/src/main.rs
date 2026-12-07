@@ -6,7 +6,7 @@ use rulebook_max_balance::MaxBalanceModuleClient;
 use rulebook_max_holders::MaxHoldersClient;
 use rulebook_testkit::Stack;
 use serde::{Deserialize, Serialize};
-use soroban_sdk::{testutils::Ledger as _, Address, Vec as SorobanVec};
+use soroban_sdk::{Address, Vec as SorobanVec};
 use std::{collections::BTreeMap, error::Error, io, path::Path, process::ExitCode};
 use stellar_tokens::rwa::compliance::ComplianceHook;
 
