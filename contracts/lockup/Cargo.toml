@@ -1,0 +1,22 @@
+[package]
+name = "rulebook-lockup"
+description = "SEP-57 compliance module with time-based lockups on minted and received tokens."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+doctest = false
+
+[dependencies]
+rulebook-shared.workspace = true
+soroban-sdk.workspace = true
+stellar-tokens.workspace = true
+
+[dev-dependencies]
+rulebook-testkit.workspace = true
+soroban-sdk = { workspace = true, features = ["testutils"] }

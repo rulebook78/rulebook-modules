@@ -1,0 +1,18 @@
+[package]
+name = "rulebook-integration-tests"
+description = "Runs the compiled module Wasm against an OpenZeppelin SEP-57 token."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dev-dependencies]
+rulebook-testkit.workspace = true
+rulebook-lockup.workspace = true
+rulebook-country-filter.workspace = true
+rulebook-max-balance.workspace = true
+rulebook-max-holders.workspace = true
+soroban-sdk = { workspace = true, features = ["testutils"] }
+stellar-tokens.workspace = true

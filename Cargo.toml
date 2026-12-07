@@ -1,0 +1,41 @@
+[workspace]
+resolver = "2"
+members = [
+    "contracts/shared",
+    "contracts/max-holders",
+    "contracts/max-balance",
+    "contracts/lockup",
+    "contracts/country-filter",
+    "testkit",
+    "tests",
+    "simulator-host",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+repository = "https://github.com/rulebook78/rulebook-modules"
+rust-version = "1.91"
+publish = false
+
+[workspace.dependencies]
+soroban-sdk = "=28.0.0"
+stellar-tokens = "=0.8.0"
+stellar-contract-utils = "=0.8.0"
+rulebook-shared = { path = "contracts/shared" }
+rulebook-testkit = { path = "testkit" }
+rulebook-max-holders = { path = "contracts/max-holders" }
+rulebook-max-balance = { path = "contracts/max-balance" }
+rulebook-lockup = { path = "contracts/lockup" }
+rulebook-country-filter = { path = "contracts/country-filter" }
+
+[profile.release]
+opt-level = "z"
+overflow-checks = true
+debug = 0
+strip = "symbols"
+debug-assertions = false
+panic = "abort"
+codegen-units = 1
+lto = true

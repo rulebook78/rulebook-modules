@@ -1,0 +1,16 @@
+[package]
+name = "rulebook-shared"
+description = "Errors, admin control and identity helpers shared by the Rulebook compliance modules."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[lib]
+doctest = false
+
+[dependencies]
+soroban-sdk.workspace = true
+stellar-tokens.workspace = true

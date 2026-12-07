@@ -1,0 +1,17 @@
+[package]
+name = "rulebook-testkit"
+description = "A minimal SEP-57 token stack built on OpenZeppelin Stellar Contracts, for tests only."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[lib]
+doctest = false
+
+[dependencies]
+soroban-sdk = { workspace = true, features = ["testutils"] }
+stellar-tokens.workspace = true
+stellar-contract-utils.workspace = true

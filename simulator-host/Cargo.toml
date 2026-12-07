@@ -1,0 +1,18 @@
+[package]
+name = "rulebook-host"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+rulebook-testkit.workspace = true
+rulebook-max-holders.workspace = true
+rulebook-max-balance.workspace = true
+rulebook-lockup.workspace = true
+rulebook-country-filter.workspace = true
+soroban-sdk = { workspace = true, features = ["testutils"] }
+stellar-tokens.workspace = true
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
