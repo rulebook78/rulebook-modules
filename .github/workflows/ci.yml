@@ -36,7 +36,6 @@ jobs:
       - run: cargo test --workspace --locked
       - name: Verify the simulator host with compiled Wasm
         run: |
-          cargo run --quiet --locked -p rulebook-host -- target/wasm32v1-none/release <<'SCENARIO' > report.json
-          {"name":"holder cap", "token":{"modules":[{"max-holders":{"max":1}}]}, "investors":{"anna":{"country":276},"ben":{"country":250}}, "steps":[{"mint":{"to":"anna","amount":1},"expect":"ok"},{"mint":{"to":"ben","amount":1},"expect":{"blocked_by":"max-holders"}}]}
-          SCENARIO
-          jq -e '.passed and .balances == {anna:"1", ben:"0"}' report.json
+          cargo run --quiet --locked -p rulebook-host -- target/wasm32v1-none/release \
+            < simulator-host/tests/fund.json > report.json
+          jq -e '.passed and (.steps | length == 10) and .balances == {anna:"0",ben:"800",chloe:"99",dan:"0"}' report.json

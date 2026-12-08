@@ -1,0 +1,29 @@
+{
+  "name": "Fund with a holder cap and lockup",
+  "token": {
+    "modules": [
+      { "max-holders": { "max": 2 } },
+      { "max-balance": { "max": 1000 } },
+      { "lockup": { "days": 30 } },
+      { "country-filter": { "mode": "allow", "countries": [250, 276] } }
+    ]
+  },
+  "investors": {
+    "anna": { "country": 276 },
+    "ben": { "country": 250 },
+    "chloe": { "country": 276 },
+    "dan": { "country": 840 }
+  },
+  "steps": [
+    { "mint": { "to": "dan", "amount": 1 }, "expect": { "blocked_by": "country-filter" } },
+    { "mint": { "to": "anna", "amount": 1001 }, "expect": { "blocked_by": "max-balance" } },
+    { "mint": { "to": "anna", "amount": 800 }, "expect": "ok" },
+    { "mint": { "to": "ben", "amount": 100 }, "expect": "ok" },
+    { "mint": { "to": "chloe", "amount": 1 }, "expect": { "blocked_by": "max-holders" } },
+    { "transfer": { "from": "anna", "to": "ben", "amount": 1 }, "expect": { "blocked_by": "lockup" } },
+    { "advance": { "days": 30 }, "expect": "ok" },
+    { "transfer": { "from": "anna", "to": "ben", "amount": 800 }, "expect": "ok" },
+    { "transfer": { "from": "ben", "to": "chloe", "amount": 100 }, "expect": "ok" },
+    { "burn": { "from": "chloe", "amount": 1 }, "expect": "ok" }
+  ]
+}
