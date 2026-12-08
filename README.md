@@ -4,6 +4,8 @@
 [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 [![Stellar Soroban](https://img.shields.io/badge/Stellar-Soroban-black.svg)](https://developers.stellar.org/docs/build/smart-contracts/overview)
 
+**Documentation:** <https://joseph-6.gitbook.io/rulebook-documentation/>
+
 Ready-made, tested compliance modules for SEP-57 permissioned tokens on Stellar: holder caps, balance
 caps, lockups and country rules, built on OpenZeppelin Stellar Contracts.
 
