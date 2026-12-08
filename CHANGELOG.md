@@ -1,8 +1,8 @@
 # Changelog
 
-This project follows [Semantic Versioning](https://semver.org). No release has been tagged yet.
+This project follows [Semantic Versioning](https://semver.org).
 
-## Unreleased
+## 0.1.0 - 2026-12-08
 
 ### Added
 - `max-holders`, `max-balance`, `lockup` and `country-filter` compliance modules.
