@@ -59,7 +59,7 @@ wraps it in a deployable contract instead of rewriting it.
 - The test token stack (`testkit/`) uses an identity verifier that does not check claims.
 - The simulator mocks all authorizations and uses synthetic investors. It shows what the configured rules
   do, not whether a deployment is configured the same way.
-- No release has been tagged and the crates are not published.
+- The crates are not published to crates.io.
 
 ## Where to go next
 

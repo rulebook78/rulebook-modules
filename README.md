@@ -100,7 +100,7 @@ The script deploys and configures the four modules and registers them on your to
 
 - Not yet bound to a real SEP-57 token on testnet (the deploy script was run with `BIND=0`).
 - Hooks do not extend the contract instance TTL (Protocol 23 restores it automatically, at a fee).
-- No release tagged; crates are not published.
+- The crates are not published to crates.io.
 
 ## Documentation
 

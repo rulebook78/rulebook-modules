@@ -34,7 +34,7 @@ The maintainers acknowledge reports on the private advisory and coordinate a fix
 
 ## Supported versions
 
-Only the latest `main`. No release has been tagged yet.
+Only the latest `main`.
 
 ## Known design limits
 
